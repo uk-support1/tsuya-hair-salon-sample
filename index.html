@@ -31,6 +31,9 @@
     line-height:2;
     -webkit-font-smoothing:antialiased;
     overflow-x:hidden;
+    /* 日本語を文節（<wbr>の位置）で改行し、単語の途中で折り返さない */
+    word-break:keep-all;
+    overflow-wrap:anywhere;
   }
   img{display:block;max-width:100%;}
   a{color:inherit;text-decoration:none;}
@@ -160,7 +163,7 @@
   .ed-body{color:var(--ink-soft); font-size:15px; max-width:640px;}
   .ed-body p + p{margin-top:22px;}
   .ed-facts{margin-top:44px; font-size:13px; color:var(--ink-soft); letter-spacing:0.02em; border-top:1px solid var(--line); padding-top:24px;}
-  .ed-facts b{color:var(--ink); font-weight:700;}
+  .ed-facts b{color:var(--ink); font-weight:700; display:inline-block; white-space:nowrap;}
 
   /* style gallery grid */
   .gallery-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:4px;}
@@ -317,7 +320,7 @@
       <li><a href="#style" class="nav-link">STYLE<span class="jp">スタイルギャラリー</span></a></li>
       <li><a href="#menu" class="nav-link">MENU<span class="jp">メニュー</span></a></li>
       <li><a href="#stylist" class="nav-link">STYLIST<span class="jp">スタイリスト</span></a></li>
-      <li><a href="#voice" class="nav-link">VOICE<span class="jp">お客様の声</span></a></li>
+      <li><a href="#voice" class="nav-link">VOICE<span class="jp">お客様の<wbr>声</span></a></li>
       <li><a href="#access" class="nav-link">ACCESS<span class="jp">アクセス・ご予約</span></a></li>
     </ul>
   </nav>
@@ -358,10 +361,10 @@
     </div>
     <div class="container">
       <span class="eyebrow">Greeting</span>
-      <h2 class="ed-heading">急かされない、<br>髪と向き合う時間を。</h2>
+      <h2 class="ed-heading">急かされない、<br>髪と<wbr>向き合う<wbr>時間を。</h2>
       <div class="ed-body">
-        <p>忙しさに追われる毎日の中でも、自分だけの時間はきっと必要だと思っています。艶が用意するのは、完全個室という、何にも急かされない空間。</p>
-        <p>鏡の前で、静かに自分の髪と向き合ってほしい。私たちが差し出せるのは、明日の朝、鏡を見るのが少しだけ楽しみになるような、そんな時間です。</p>
+        <p>忙しさに<wbr>追われる<wbr>毎日の<wbr>中でも、<wbr>自分だけの<wbr>時間は<wbr>きっと<wbr>必要だと<wbr>思っています。<wbr>艶が<wbr>用意するのは、<wbr>完全個室と<wbr>いう、<wbr>何にも<wbr>急かされない<wbr>空間。</p>
+        <p>鏡の<wbr>前で、<wbr>静かに<wbr>自分の<wbr>髪と<wbr>向き合ってほしい。<wbr>私たちが<wbr>差し出せるのは、<wbr>明日の<wbr>朝、<wbr>鏡を<wbr>見るのが<wbr>少しだけ<wbr>楽しみに<wbr>なるような、<wbr>そんな<wbr>時間です。</p>
       </div>
       <div class="ed-facts"><b>完全個室・完全予約制</b>　／　<b>1日3組限定</b>　／　<b>施術目安90分</b></div>
     </div>
@@ -370,10 +373,10 @@
   <section class="sec-divider" id="concept">
     <div class="container">
       <span class="eyebrow reveal" style="--rd:.05s;">Identity</span>
-      <h2 class="ed-heading reveal" style="--rd:.1s;">その艶は、<br>あなただけのもの。</h2>
+      <h2 class="ed-heading reveal" style="--rd:.1s;">その<wbr>艶は、<br>あなただけの<wbr>もの。</h2>
       <div class="ed-body reveal" style="--rd:.2s;">
-        <p>髪質の悩みも、癖も、十人十色。同じ艶は、二つとない。流行りのスタイルをなぞるのではなく、その人の骨格・生き方に似合う"艶"を見つけ出すこと。それが、私たちの一貫した哲学です。</p>
-        <p>人生を変えることはできなくても、鏡に映る自分を少しだけ好きにするお手伝いはできる——そう信じて、日々ハサミを持っています。「艶」という一文字に込めたのは、派手さではなく、静かな輝きを大切にしたいという想いです。</p>
+        <p>髪質の<wbr>悩みも、<wbr>癖も、<wbr>十人十色。<wbr>同じ<wbr>艶は、<wbr>二つとない。<wbr>流行りの<wbr>スタイルを<wbr>なぞるのではなく、<wbr>その<wbr>人の<wbr>骨格・<wbr>生き方に<wbr>似合う<wbr>"艶"を<wbr>見つけ出す<wbr>こと。<wbr>それが、<wbr>私たちの<wbr>一貫した<wbr>哲学です。</p>
+        <p>人生を<wbr>変える<wbr>ことは<wbr>できなくても、<wbr>鏡に<wbr>映る<wbr>自分を<wbr>少しだけ<wbr>好きに<wbr>する<wbr>お手伝いは<wbr>できる<wbr>——そう<wbr>信じて、<wbr>日々<wbr>ハサミを<wbr>持っています。<wbr>「艶」と<wbr>いう<wbr>一文字に<wbr>込めたのは、<wbr>派手さではなく、<wbr>静かな<wbr>輝きを<wbr>大切に<wbr>したいと<wbr>いう<wbr>想いです。</p>
       </div>
     </div>
   </section>
@@ -425,25 +428,25 @@
   <section class="sec-divider" id="menu">
     <div class="container">
       <span class="eyebrow reveal" style="--rd:.05s;">Menu</span>
-      <h2 class="ed-heading reveal" style="--rd:.1s;">髪と向き合う、<br>シンプルなメニュー。</h2>
+      <h2 class="ed-heading reveal" style="--rd:.1s;">髪と<wbr>向き合う、<br>シンプルな<wbr>メニュー。</h2>
       <div class="ed-body reveal" style="--rd:.15s;">
-        <p>艶では全ての施術前に、時間をかけたカウンセリングを行っています。カット・カラー・トリートメント以外のご相談も、お気軽にどうぞ。</p>
+        <p>艶では<wbr>全ての<wbr>施術前に、<wbr>時間を<wbr>かけた<wbr>カウンセリングを<wbr>行っています。<wbr>カット・<wbr>カラー・<wbr>トリートメント<wbr>以外の<wbr>ご相談も、<wbr>お気軽に<wbr>どうぞ。</p>
       </div>
       <div class="menu-list reveal" style="--rd:.2s;">
         <div class="menu-row">
-          <div class="menu-row-left"><span class="menu-en">CUT</span><span class="menu-jp">カウンセリング込みのカット</span></div>
+          <div class="menu-row-left"><span class="menu-en">CUT</span><span class="menu-jp">カウンセリング込みの<wbr>カット</span></div>
           <span class="menu-price">¥8,000〜</span>
         </div>
         <div class="menu-row">
-          <div class="menu-row-left"><span class="menu-en">COLOR</span><span class="menu-jp">上質な発色にこだわるカラー</span></div>
+          <div class="menu-row-left"><span class="menu-en">COLOR</span><span class="menu-jp">上質な<wbr>発色に<wbr>こだわる<wbr>カラー</span></div>
           <span class="menu-price">¥12,000〜</span>
         </div>
         <div class="menu-row">
-          <div class="menu-row-left"><span class="menu-en">TREATMENT</span><span class="menu-jp">髪質から見直すトリートメント</span></div>
+          <div class="menu-row-left"><span class="menu-en">TREATMENT</span><span class="menu-jp">髪質から<wbr>見直す<wbr>トリートメント</span></div>
           <span class="menu-price">¥6,000〜</span>
         </div>
         <div class="menu-row">
-          <div class="menu-row-left"><span class="menu-en">HEAD SPA</span><span class="menu-jp">頭皮からほどくヘッドスパ</span></div>
+          <div class="menu-row-left"><span class="menu-en">HEAD SPA</span><span class="menu-jp">頭皮から<wbr>ほどく<wbr>ヘッドスパ</span></div>
           <span class="menu-price">¥7,000〜</span>
         </div>
       </div>
@@ -453,7 +456,7 @@
   <section class="sec-divider" id="gallery">
     <div class="container">
       <span class="eyebrow reveal" style="--rd:.05s;">Photo Gallery</span>
-      <h2 class="ed-heading reveal" style="--rd:.1s;">サロンの、<br>静かな景色。</h2>
+      <h2 class="ed-heading reveal" style="--rd:.1s;">サロンの、<br>静かな<wbr>景色。</h2>
     </div>
     <div class="mosaic reveal" style="--rd:.15s;">
       <div class="m-item tall"><img src="assets/int-reception.jpg" alt="Mirror" loading="lazy"><span class="m-caption">MIRROR</span></div>
@@ -481,8 +484,8 @@
         <span class="stylist-eyebrow">Stylist</span>
         <h2 class="stylist-huge">KENTA<br>UEHARA</h2>
         <p class="stylist-jp">上原 健太 — Representative Stylist</p>
-        <p class="stylist-bio">高知大学時代、暮らしていた南溟寮で、気づけば仲間の髪を切る日々を過ごしていた。のべ500人を超えたころ、学園祭「黒潮祭」でヘアサロンブースを出店——それが、この道を志す最初のきっかけだった。</p>
-        <p class="stylist-quote">人は、願望すれば変われる。その一歩を踏み出す勇気を後押しし、お客様が"なりたい自分"になれるよう支え続けたい。</p>
+        <p class="stylist-bio">高知大学時代、<wbr>暮らしていた<wbr>南溟寮で、<wbr>気づけば<wbr>仲間の<wbr>髪を<wbr>切る<wbr>日々を<wbr>過ごしていた。<wbr>のべ500人を<wbr>超えたころ、<wbr>学園祭<wbr>「黒潮祭」で<wbr>ヘアサロンブースを<wbr>出店——それが、<wbr>この<wbr>道を<wbr>志す<wbr>最初の<wbr>きっかけだった。</p>
+        <p class="stylist-quote">人は、<wbr>願望すれば<wbr>変われる。<wbr>その<wbr>一歩を<wbr>踏み出す勇気を<wbr>後押しし、<wbr>お客様が<wbr>"なりたい自分"に<wbr>なれるよう<wbr>支え続けたい。</p>
       </div>
     </div>
   </section>
@@ -490,37 +493,37 @@
   <section class="sec-divider" id="voice">
     <div class="container">
       <span class="eyebrow reveal" style="--rd:.05s;">Voice</span>
-      <h2 class="ed-heading reveal" style="--rd:.1s;">艶をまとった、<br>お客様の声。</h2>
+      <h2 class="ed-heading reveal" style="--rd:.1s;">艶を<wbr>まとった、<br>お客様の<wbr>声。</h2>
       <div class="voice-row reveal" style="--rd:.12s;">
         <div class="voice-photo">
           <img src="assets/voice-photo.jpg" alt="お客様をお見送りする" loading="lazy">
         </div>
         <div class="voice-marquee-wrap">
       <div class="voice-track">
-        <div class="voice-card"><p class="voice-text">扱いにくかった髪が、艶やかにまとまるようになりました。仕上がりの持ちも全然違います。</p><div class="voice-meta">30s / OFFICE WORKER</div></div>
-        <div class="voice-card"><p class="voice-text">完全個室だから、周りを気にせず自分の時間に集中できます。静かな時間そのものが贅沢です。</p><div class="voice-meta">40s / ENTREPRENEUR</div></div>
-        <div class="voice-card"><p class="voice-text">カウンセリングがとても丁寧で、毎回安心してお任せできます。似合わせる力に信頼があります。</p><div class="voice-meta">20s / OFFICE WORKER</div></div>
-        <div class="voice-card"><p class="voice-text">白髪もきれいにぼかしてもらえて、自然な仕上がりに満足しています。</p><div class="voice-meta">50s / SELF-EMPLOYED</div></div>
-        <div class="voice-card"><p class="voice-text">前髪の作り方ひとつで印象がガラッと変わることに驚きました。</p><div class="voice-meta">20s / STUDENT</div></div>
-        <div class="voice-card"><p class="voice-text">上原さんの手つきが丁寧で、切られている時間そのものが心地よいです。</p><div class="voice-meta">30s / DESIGNER</div></div>
-        <div class="voice-card"><p class="voice-text">縮毛矯正なのに、ぺたんこにならず自然なツヤが出るのが嬉しい。</p><div class="voice-meta">40s / OFFICE WORKER</div></div>
-        <div class="voice-card"><p class="voice-text">香りや音楽まで含めて、非日常の時間を過ごせるサロンです。</p><div class="voice-meta">30s / NURSE</div></div>
-        <div class="voice-card"><p class="voice-text">骨格に合わせた提案が的確で、毎回「これだ」と思える仕上がりに。</p><div class="voice-meta">20s / OFFICE WORKER</div></div>
-        <div class="voice-card"><p class="voice-text">忙しい毎日の中で、ここでの時間だけは自分を取り戻せる気がします。</p><div class="voice-meta">40s / ENTREPRENEUR</div></div>
-        <div class="voice-card"><p class="voice-text">パーマの持ちがよく、朝のスタイリングがぐっと楽になりました。</p><div class="voice-meta">30s / TEACHER</div></div>
-        <div class="voice-card"><p class="voice-text">初めての完全個室サロンで緊張しましたが、居心地の良さに驚きました。</p><div class="voice-meta">20s / OFFICE WORKER</div></div>
-        <div class="voice-card" aria-hidden="true"><p class="voice-text">扱いにくかった髪が、艶やかにまとまるようになりました。仕上がりの持ちも全然違います。</p><div class="voice-meta">30s / OFFICE WORKER</div></div>
-        <div class="voice-card" aria-hidden="true"><p class="voice-text">完全個室だから、周りを気にせず自分の時間に集中できます。静かな時間そのものが贅沢です。</p><div class="voice-meta">40s / ENTREPRENEUR</div></div>
-        <div class="voice-card" aria-hidden="true"><p class="voice-text">カウンセリングがとても丁寧で、毎回安心してお任せできます。似合わせる力に信頼があります。</p><div class="voice-meta">20s / OFFICE WORKER</div></div>
-        <div class="voice-card" aria-hidden="true"><p class="voice-text">白髪もきれいにぼかしてもらえて、自然な仕上がりに満足しています。</p><div class="voice-meta">50s / SELF-EMPLOYED</div></div>
-        <div class="voice-card" aria-hidden="true"><p class="voice-text">前髪の作り方ひとつで印象がガラッと変わることに驚きました。</p><div class="voice-meta">20s / STUDENT</div></div>
-        <div class="voice-card" aria-hidden="true"><p class="voice-text">上原さんの手つきが丁寧で、切られている時間そのものが心地よいです。</p><div class="voice-meta">30s / DESIGNER</div></div>
-        <div class="voice-card" aria-hidden="true"><p class="voice-text">縮毛矯正なのに、ぺたんこにならず自然なツヤが出るのが嬉しい。</p><div class="voice-meta">40s / OFFICE WORKER</div></div>
-        <div class="voice-card" aria-hidden="true"><p class="voice-text">香りや音楽まで含めて、非日常の時間を過ごせるサロンです。</p><div class="voice-meta">30s / NURSE</div></div>
-        <div class="voice-card" aria-hidden="true"><p class="voice-text">骨格に合わせた提案が的確で、毎回「これだ」と思える仕上がりに。</p><div class="voice-meta">20s / OFFICE WORKER</div></div>
-        <div class="voice-card" aria-hidden="true"><p class="voice-text">忙しい毎日の中で、ここでの時間だけは自分を取り戻せる気がします。</p><div class="voice-meta">40s / ENTREPRENEUR</div></div>
-        <div class="voice-card" aria-hidden="true"><p class="voice-text">パーマの持ちがよく、朝のスタイリングがぐっと楽になりました。</p><div class="voice-meta">30s / TEACHER</div></div>
-        <div class="voice-card" aria-hidden="true"><p class="voice-text">初めての完全個室サロンで緊張しましたが、居心地の良さに驚きました。</p><div class="voice-meta">20s / OFFICE WORKER</div></div>
+        <div class="voice-card"><p class="voice-text">扱いにくかった<wbr>髪が、<wbr>艶やかに<wbr>まとまるように<wbr>なりました。<wbr>仕上がりの<wbr>持ちも<wbr>全然<wbr>違います。</p><div class="voice-meta">30s / OFFICE WORKER</div></div>
+        <div class="voice-card"><p class="voice-text">完全個室だから、<wbr>周りを<wbr>気に<wbr>せず<wbr>自分の<wbr>時間に<wbr>集中できます。<wbr>静かな<wbr>時間<wbr>その<wbr>ものが<wbr>贅沢です。</p><div class="voice-meta">40s / ENTREPRENEUR</div></div>
+        <div class="voice-card"><p class="voice-text">カウンセリングが<wbr>とても<wbr>丁寧で、<wbr>毎回<wbr>安心して<wbr>お任せできます。<wbr>似合わせる<wbr>力に<wbr>信頼が<wbr>あります。</p><div class="voice-meta">20s / OFFICE WORKER</div></div>
+        <div class="voice-card"><p class="voice-text">白髪も<wbr>きれいに<wbr>ぼかして<wbr>もらえて、<wbr>自然な<wbr>仕上がりに<wbr>満足しています。</p><div class="voice-meta">50s / SELF-EMPLOYED</div></div>
+        <div class="voice-card"><p class="voice-text">前髪の<wbr>作り方<wbr>ひとつで<wbr>印象が<wbr>ガラッと<wbr>変わる<wbr>ことに<wbr>驚きました。</p><div class="voice-meta">20s / STUDENT</div></div>
+        <div class="voice-card"><p class="voice-text">上原さんの<wbr>手つきが<wbr>丁寧で、<wbr>切られている<wbr>時間<wbr>その<wbr>ものが<wbr>心地よいです。</p><div class="voice-meta">30s / DESIGNER</div></div>
+        <div class="voice-card"><p class="voice-text">縮毛矯正なのに、<wbr>ぺたんこに<wbr>ならず<wbr>自然な<wbr>ツヤが<wbr>出るのが<wbr>嬉しい。</p><div class="voice-meta">40s / OFFICE WORKER</div></div>
+        <div class="voice-card"><p class="voice-text">香りや<wbr>音楽まで<wbr>含めて、<wbr>非日常の<wbr>時間を<wbr>過ごせる<wbr>サロンです。</p><div class="voice-meta">30s / NURSE</div></div>
+        <div class="voice-card"><p class="voice-text">骨格に<wbr>合わせた<wbr>提案が<wbr>的確で、<wbr>毎回<wbr>「これだ」と<wbr>思える<wbr>仕上がりに。</p><div class="voice-meta">20s / OFFICE WORKER</div></div>
+        <div class="voice-card"><p class="voice-text">忙しい<wbr>毎日の<wbr>中で、<wbr>ここでの<wbr>時間だけは<wbr>自分を<wbr>取り戻せる<wbr>気が<wbr>します。</p><div class="voice-meta">40s / ENTREPRENEUR</div></div>
+        <div class="voice-card"><p class="voice-text">パーマの<wbr>持ちが<wbr>よく、<wbr>朝の<wbr>スタイリングが<wbr>ぐっと<wbr>楽に<wbr>なりました。</p><div class="voice-meta">30s / TEACHER</div></div>
+        <div class="voice-card"><p class="voice-text">初めての<wbr>完全個室サロンで<wbr>緊張しましたが、<wbr>居心地の<wbr>良さに<wbr>驚きました。</p><div class="voice-meta">20s / OFFICE WORKER</div></div>
+        <div class="voice-card" aria-hidden="true"><p class="voice-text">扱いにくかった<wbr>髪が、<wbr>艶やかに<wbr>まとまるように<wbr>なりました。<wbr>仕上がりの<wbr>持ちも<wbr>全然<wbr>違います。</p><div class="voice-meta">30s / OFFICE WORKER</div></div>
+        <div class="voice-card" aria-hidden="true"><p class="voice-text">完全個室だから、<wbr>周りを<wbr>気に<wbr>せず<wbr>自分の<wbr>時間に<wbr>集中できます。<wbr>静かな<wbr>時間<wbr>その<wbr>ものが<wbr>贅沢です。</p><div class="voice-meta">40s / ENTREPRENEUR</div></div>
+        <div class="voice-card" aria-hidden="true"><p class="voice-text">カウンセリングが<wbr>とても<wbr>丁寧で、<wbr>毎回<wbr>安心して<wbr>お任せできます。<wbr>似合わせる<wbr>力に<wbr>信頼が<wbr>あります。</p><div class="voice-meta">20s / OFFICE WORKER</div></div>
+        <div class="voice-card" aria-hidden="true"><p class="voice-text">白髪も<wbr>きれいに<wbr>ぼかして<wbr>もらえて、<wbr>自然な<wbr>仕上がりに<wbr>満足しています。</p><div class="voice-meta">50s / SELF-EMPLOYED</div></div>
+        <div class="voice-card" aria-hidden="true"><p class="voice-text">前髪の<wbr>作り方<wbr>ひとつで<wbr>印象が<wbr>ガラッと<wbr>変わる<wbr>ことに<wbr>驚きました。</p><div class="voice-meta">20s / STUDENT</div></div>
+        <div class="voice-card" aria-hidden="true"><p class="voice-text">上原さんの<wbr>手つきが<wbr>丁寧で、<wbr>切られている<wbr>時間<wbr>その<wbr>ものが<wbr>心地よいです。</p><div class="voice-meta">30s / DESIGNER</div></div>
+        <div class="voice-card" aria-hidden="true"><p class="voice-text">縮毛矯正なのに、<wbr>ぺたんこに<wbr>ならず<wbr>自然な<wbr>ツヤが<wbr>出るのが<wbr>嬉しい。</p><div class="voice-meta">40s / OFFICE WORKER</div></div>
+        <div class="voice-card" aria-hidden="true"><p class="voice-text">香りや<wbr>音楽まで<wbr>含めて、<wbr>非日常の<wbr>時間を<wbr>過ごせる<wbr>サロンです。</p><div class="voice-meta">30s / NURSE</div></div>
+        <div class="voice-card" aria-hidden="true"><p class="voice-text">骨格に<wbr>合わせた<wbr>提案が<wbr>的確で、<wbr>毎回<wbr>「これだ」と<wbr>思える<wbr>仕上がりに。</p><div class="voice-meta">20s / OFFICE WORKER</div></div>
+        <div class="voice-card" aria-hidden="true"><p class="voice-text">忙しい<wbr>毎日の<wbr>中で、<wbr>ここでの<wbr>時間だけは<wbr>自分を<wbr>取り戻せる<wbr>気が<wbr>します。</p><div class="voice-meta">40s / ENTREPRENEUR</div></div>
+        <div class="voice-card" aria-hidden="true"><p class="voice-text">パーマの<wbr>持ちが<wbr>よく、<wbr>朝の<wbr>スタイリングが<wbr>ぐっと<wbr>楽に<wbr>なりました。</p><div class="voice-meta">30s / TEACHER</div></div>
+        <div class="voice-card" aria-hidden="true"><p class="voice-text">初めての<wbr>完全個室サロンで<wbr>緊張しましたが、<wbr>居心地の<wbr>良さに<wbr>驚きました。</p><div class="voice-meta">20s / OFFICE WORKER</div></div>
         </div>
         </div>
       </div>
@@ -530,7 +533,7 @@
   <section class="sec-divider" id="access">
     <div class="container">
       <span class="eyebrow reveal" style="--rd:.05s;">Access &amp; Reservation</span>
-      <h2 class="ed-heading reveal" style="--rd:.1s;">静けさの中で、<br>髪と向き合う日を。</h2>
+      <h2 class="ed-heading reveal" style="--rd:.1s;">静けさの<wbr>中で、<br>髪と<wbr>向き合う<wbr>日を。</h2>
       <div class="access-grid reveal" style="--rd:.15s;">
         <div>
           <div class="access-block">
@@ -539,7 +542,7 @@
           </div>
           <div class="access-block">
             <div class="access-label">ACCESS</div>
-            <div class="access-value">地下鉄○○駅 ○番出口から徒歩3分</div>
+            <div class="access-value">地下鉄○○駅 ○番出口から<wbr>徒歩3分</div>
           </div>
           <div class="access-map">
             <iframe src="https://maps.google.com/maps?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA&z=15&output=embed" width="100%" height="220" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="サロン周辺地図"></iframe>
@@ -550,7 +553,7 @@
             <div class="access-label">RESERVATION</div>
             <div class="access-value"><a href="tel:0570-XXX-XXX">0570-XXX-XXX</a><br>受付 10:00 — 19:00　定休日:月曜</div>
           </div>
-          <a href="#" class="access-btn">WEBで予約する</a>
+          <a href="#" class="access-btn">WEBで<wbr>予約する</a>
         </div>
       </div>
     </div>
